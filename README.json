@@ -19,7 +19,7 @@
             "open_issues": 1398,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45461,
+            "stars": 45465,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -88,11 +88,11 @@
             "id": 310611,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T00:49:14Z",
-            "open_issues": 42,
+            "last_commit": "2026-11-28T16:49:57Z",
+            "open_issues": 41,
             "owner": "apache",
             "repo": "thrift",
-            "stars": 10972,
+            "stars": 10974,
             "topics": [
               "actionscript",
               "c",
@@ -125,7 +125,7 @@
             "open_issues": 25,
             "owner": "cloudevents",
             "repo": "spec",
-            "stars": 5966,
+            "stars": 5967,
             "topics": [
               "serverless",
               "specification"
@@ -282,7 +282,7 @@
             "open_issues": 2708,
             "owner": "ziglang",
             "repo": "zig",
-            "stars": 43383,
+            "stars": 43396,
             "topics": [
               "compiler",
               "language",
@@ -407,7 +407,7 @@
             "open_issues": 1294,
             "owner": "dart-lang",
             "repo": "language",
-            "stars": 2941,
+            "stars": 2940,
             "topics": [
               "dart-language",
               "language-changes",
@@ -432,7 +432,7 @@
             "open_issues": 197,
             "owner": "ghc-proposals",
             "repo": "ghc-proposals",
-            "stars": 707,
+            "stars": 708,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -797,7 +797,7 @@
             "open_issues": 19,
             "owner": "django",
             "repo": "deps",
-            "stars": 531,
+            "stars": 532,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -1059,7 +1059,7 @@
             "open_issues": 49,
             "owner": "lightning",
             "repo": "bolts",
-            "stars": 2257,
+            "stars": 2256,
             "topics": [
               "bitcoin",
               "blockchain",
@@ -1085,7 +1085,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-23T12:09:15Z",
-            "open_issues": 195,
+            "open_issues": 196,
             "owner": "libp2p",
             "repo": "specs",
             "stars": 1787,
@@ -1105,8 +1105,8 @@
             "id": 50844973,
             "language": "Markdown",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-27T14:56:58Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-28T16:40:43Z",
+            "open_issues": 35,
             "owner": "satoshilabs",
             "repo": "slips",
             "stars": 1701,
@@ -1399,7 +1399,7 @@
             "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11292,
+            "stars": 11293,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -1430,7 +1430,7 @@
             "open_issues": 83,
             "owner": "yosriady",
             "repo": "awesome-api-devtools",
-            "stars": 4013,
+            "stars": 4012,
             "topics": [
               "api",
               "api-client",
@@ -1489,7 +1489,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:04:47.103Z",
+    "last_updated": "2026-11-29T00:45:02.768Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specifications, or something else",
