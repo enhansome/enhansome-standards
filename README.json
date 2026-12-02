@@ -15,11 +15,11 @@
             "id": 27729880,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T04:18:26Z",
-            "open_issues": 1405,
+            "last_commit": "2026-12-02T08:34:53Z",
+            "open_issues": 1413,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45475,
+            "stars": 45479,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -40,7 +40,7 @@
             "open_issues": 2,
             "owner": "shieldfy",
             "repo": "API-Security-Checklist",
-            "stars": 23375,
+            "stars": 23379,
             "topics": [
               "api",
               "jwt",
@@ -63,10 +63,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-10-30T20:17:50Z",
-            "open_issues": 183,
+            "open_issues": 182,
             "owner": "microsoft",
             "repo": "api-guidelines",
-            "stars": 23363,
+            "stars": 23366,
             "topics": [
               "api",
               "guidelines",
@@ -88,11 +88,11 @@
             "id": 310611,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T06:10:23Z",
-            "open_issues": 48,
+            "last_commit": "2026-12-01T13:06:49Z",
+            "open_issues": 45,
             "owner": "apache",
             "repo": "thrift",
-            "stars": 10973,
+            "stars": 10972,
             "topics": [
               "actionscript",
               "c",
@@ -175,7 +175,7 @@
             "open_issues": 9,
             "owner": "omniti-labs",
             "repo": "jsend",
-            "stars": 1724,
+            "stars": 1725,
             "topics": [
               "json"
             ]
@@ -279,10 +279,10 @@
             "language": "Zig",
             "license": "MIT",
             "last_commit": "2025-11-27T01:42:59Z",
-            "open_issues": 2688,
+            "open_issues": 2687,
             "owner": "ziglang",
             "repo": "zig",
-            "stars": 43484,
+            "stars": 43524,
             "topics": [
               "compiler",
               "language",
@@ -307,7 +307,7 @@
             "open_issues": 7,
             "owner": "tc39",
             "repo": "proposals",
-            "stars": 19205,
+            "stars": 19206,
             "topics": [
               "committee",
               "ecmascript",
@@ -361,7 +361,7 @@
             "open_issues": 12,
             "owner": "Kotlin",
             "repo": "KEEP",
-            "stars": 3777,
+            "stars": 3778,
             "topics": [
               "evolution",
               "kotlin",
@@ -386,7 +386,7 @@
             "open_issues": 5,
             "owner": "golang",
             "repo": "proposal",
-            "stars": 3458,
+            "stars": 3459,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -404,7 +404,7 @@
             "language": "TeX",
             "license": "NOASSERTION",
             "last_commit": "2026-12-01T01:04:25Z",
-            "open_issues": 1292,
+            "open_issues": 1293,
             "owner": "dart-lang",
             "repo": "language",
             "stars": 2941,
@@ -428,11 +428,11 @@
             "id": 62967877,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-12-01T08:16:22Z",
+            "last_commit": "2026-12-01T11:50:10Z",
             "open_issues": 197,
             "owner": "ghc-proposals",
             "repo": "ghc-proposals",
-            "stars": 708,
+            "stars": 709,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -542,7 +542,7 @@
             "open_issues": 56,
             "owner": "rocq-prover",
             "repo": "rfcs",
-            "stars": 66,
+            "stars": 67,
             "topics": [
               "rfc",
               "rocq-prover"
@@ -593,7 +593,7 @@
             "open_issues": 53,
             "owner": "reactjs",
             "repo": "rfcs",
-            "stars": 5815,
+            "stars": 5814,
             "topics": []
           },
           "first_seen": "2026-08-29T02:21:20.623Z"
@@ -631,11 +631,11 @@
             "id": 184463891,
             "language": "Makefile",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T02:41:44Z",
-            "open_issues": 278,
+            "last_commit": "2026-12-01T22:18:17Z",
+            "open_issues": 282,
             "owner": "open-telemetry",
             "repo": "opentelemetry-specification",
-            "stars": 4407,
+            "stars": 4411,
             "topics": [
               "opentelemetry"
             ]
@@ -655,10 +655,10 @@
             "language": "Dockerfile",
             "license": "Apache-2.0",
             "last_commit": "2026-11-17T13:01:28Z",
-            "open_issues": 18,
+            "open_issues": 19,
             "owner": "compose-spec",
             "repo": "compose-spec",
-            "stars": 2744,
+            "stars": 2745,
             "topics": [
               "compose",
               "containers",
@@ -682,7 +682,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-09-17T15:51:19Z",
-            "open_issues": 280,
+            "open_issues": 281,
             "owner": "react-native-community",
             "repo": "discussions-and-proposals",
             "stars": 1824,
@@ -711,7 +711,7 @@
             "open_issues": 79,
             "owner": "projectfluent",
             "repo": "fluent",
-            "stars": 1698,
+            "stars": 1699,
             "topics": [
               "asdl",
               "ebnf",
@@ -1003,7 +1003,7 @@
             "id": 381387852,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-12-01T05:04:16Z",
+            "last_commit": "2026-12-01T13:48:31Z",
             "open_issues": 76,
             "owner": "conda",
             "repo": "ceps",
@@ -1084,7 +1084,7 @@
             "id": 68122771,
             "language": null,
             "license": null,
-            "last_commit": "2026-11-30T19:19:46Z",
+            "last_commit": "2026-12-01T20:32:30Z",
             "open_issues": 193,
             "owner": "libp2p",
             "repo": "specs",
@@ -1105,7 +1105,7 @@
             "id": 50844973,
             "language": "Markdown",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-30T17:41:51Z",
+            "last_commit": "2026-12-01T16:43:43Z",
             "open_issues": 36,
             "owner": "satoshilabs",
             "repo": "slips",
@@ -1305,8 +1305,8 @@
             "id": 604090446,
             "language": null,
             "license": "NOASSERTION",
-            "last_commit": "2026-11-26T16:06:33Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-02T11:23:48Z",
+            "open_issues": 13,
             "owner": "0xPolygon",
             "repo": "Polygon-Improvement-Proposals",
             "stars": 121,
@@ -1399,7 +1399,7 @@
             "open_issues": 0,
             "owner": "Kristories",
             "repo": "awesome-guidelines",
-            "stars": 11301,
+            "stars": 11304,
             "topics": [
               "awesome",
               "awesome-guidelines",
@@ -1427,7 +1427,7 @@
             "language": null,
             "license": null,
             "last_commit": "2025-12-20T03:13:46Z",
-            "open_issues": 83,
+            "open_issues": 84,
             "owner": "yosriady",
             "repo": "awesome-api-devtools",
             "stars": 4012,
@@ -1489,7 +1489,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:00:32.938Z",
+    "last_updated": "2026-12-02T15:42:16.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specifications, or something else",
